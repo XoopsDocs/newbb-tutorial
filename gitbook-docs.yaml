@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS NewBB Tutorial
+  structure:
+    - type: space
+      key: space-en
+      title: English
+      path: en
+      default: true
+      content:
+        directory: ./
+        language: en
+    - type: space
+      key: space-ru
+      title: Русский
+      path: ru
+      content:
+        directory: ./ru
+        language: ru
